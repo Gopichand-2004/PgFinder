@@ -1,0 +1,169 @@
+.manageowners {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 24px;
+}
+
+.manageowners-back {
+    background: none;
+    border: none;
+    color: #1565c0;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    margin-bottom: 24px;
+    padding: 0;
+}
+
+.manageowners-back:hover {
+    text-decoration: underline;
+}
+
+.manageowners-title {
+    font-size: 24px;
+    font-weight: 700;
+    color: #1a1a2e;
+    margin: 0 0 8px 0;
+}
+
+.manageowners-count {
+    font-size: 14px;
+    color: #888;
+    margin-bottom: 24px;
+}
+
+.manageowners-empty {
+    text-align: center;
+    color: #888;
+    padding: 40px;
+}
+
+.manageowners-list {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.manageowners-card {
+    background-color: white;
+    border-radius: 12px;
+    padding: 20px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+}
+
+.manageowners-card-left {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.manageowners-avatar {
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    background-color: #e3f2fd;
+    color: #1565c0;
+    font-size: 20px;
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.manageowners-info h3 {
+    font-size: 16px;
+    font-weight: 600;
+    color: #1a1a2e;
+    margin: 0 0 4px 0;
+}
+
+.manageowners-info p {
+    font-size: 13px;
+    color: #888;
+    margin: 0 0 4px 0;
+}
+
+.manageowners-listings {
+    font-size: 13px;
+    color: #555;
+    font-weight: 500;
+}
+
+.manageowners-card-right {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 10px;
+}
+
+.manageowners-status {
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.manageowners-status.active {
+    color: #2e7d32;
+}
+
+.manageowners-status.blocked {
+    color: #c62828;
+}
+
+.manageowners-actions {
+    display: flex;
+    gap: 8px;
+}
+
+.manageowners-btn {
+    padding: 8px 16px;
+    border-radius: 6px;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    border: none;
+    transition: opacity 0.2s;
+}
+
+.manageowners-btn:hover {
+    opacity: 0.85;
+}
+
+.manageowners-btn.block {
+    background-color: #fff3e0;
+    color: #e65100;
+}
+
+.manageowners-btn.unblock {
+    background-color: #e8f5e9;
+    color: #2e7d32;
+}
+
+.manageowners-btn.remove {
+    background-color: #ffebee;
+    color: #c62828;
+}
+
+@media (max-width: 600px) {
+    .manageowners-card {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .manageowners-card-right {
+        align-items: flex-start;
+        width: 100%;
+    }
+
+    .manageowners-actions {
+        width: 100%;
+    }
+
+    .manageowners-btn {
+        flex: 1;
+        text-align: center;
+    }
+}

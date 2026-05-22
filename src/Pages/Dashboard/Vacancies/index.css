@@ -1,0 +1,174 @@
+.vacancies {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 24px;
+}
+
+.vacancies-back {
+    background: none;
+    border: none;
+    color: #1565c0;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    margin-bottom: 24px;
+    padding: 0;
+}
+
+.vacancies-back:hover {
+    text-decoration: underline;
+}
+
+.vacancies-title {
+    font-size: 24px;
+    font-weight: 700;
+    color: #1a1a2e;
+    margin: 0 0 8px 0;
+}
+
+.vacancies-subtitle {
+    font-size: 14px;
+    color: #888;
+    margin-bottom: 32px;
+}
+
+.vacancies-list {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.vacancies-card {
+    background-color: white;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    overflow: hidden;
+    padding: 16px;
+    gap: 16px;
+}
+
+.vacancies-card-left {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.vacancies-card-image {
+    width: 80px;
+    height: 80px;
+    border-radius: 8px;
+    object-fit: cover;
+}
+
+.vacancies-card-info h3 {
+    font-size: 16px;
+    font-weight: 600;
+    color: #1a1a2e;
+    margin: 0 0 4px 0;
+}
+
+.vacancies-card-info p {
+    font-size: 13px;
+    color: #888;
+    margin: 0 0 4px 0;
+}
+
+.vacancies-total {
+    font-size: 13px;
+    color: #555;
+    font-weight: 500;
+}
+
+.vacancies-card-right {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+}
+
+.vacancies-label {
+    font-size: 13px;
+    color: #888;
+    font-weight: 500;
+    margin: 0;
+}
+
+.vacancies-counter {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.vacancies-btn {
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    border: none;
+    font-size: 20px;
+    font-weight: 700;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: opacity 0.2s;
+}
+
+.vacancies-btn.minus {
+    background-color: #ffebee;
+    color: #c62828;
+}
+
+.vacancies-btn.plus {
+    background-color: #e8f5e9;
+    color: #2e7d32;
+}
+
+.vacancies-btn:disabled {
+    opacity: 0.3;
+    cursor: not-allowed;
+}
+
+.vacancies-number {
+    font-size: 28px;
+    font-weight: 700;
+    color: #1565c0;
+    min-width: 40px;
+    text-align: center;
+}
+
+.vacancies-number.zero {
+    color: #f44336;
+}
+
+.vacancies-status {
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.vacancies-status.available {
+    color: #2e7d32;
+}
+
+.vacancies-status.full {
+    color: #c62828;
+}
+
+@media (max-width: 600px) {
+    .vacancies-card {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .vacancies-card-right {
+        align-items: flex-start;
+        width: 100%;
+    }
+
+    .vacancies-counter {
+        width: 100%;
+        justify-content: center;
+    }
+}

@@ -1,0 +1,163 @@
+.manageseekers {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 24px;
+}
+
+.manageseekers-back {
+    background: none;
+    border: none;
+    color: #1565c0;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    margin-bottom: 24px;
+    padding: 0;
+}
+
+.manageseekers-back:hover {
+    text-decoration: underline;
+}
+
+.manageseekers-title {
+    font-size: 24px;
+    font-weight: 700;
+    color: #1a1a2e;
+    margin: 0 0 8px 0;
+}
+
+.manageseekers-count {
+    font-size: 14px;
+    color: #888;
+    margin-bottom: 24px;
+}
+
+.manageseekers-empty {
+    text-align: center;
+    color: #888;
+    padding: 40px;
+}
+
+.manageseekers-list {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.manageseekers-card {
+    background-color: white;
+    border-radius: 12px;
+    padding: 20px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+}
+
+.manageseekers-card-left {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.manageseekers-avatar {
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    background-color: #e8f5e9;
+    color: #2e7d32;
+    font-size: 20px;
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.manageseekers-info h3 {
+    font-size: 16px;
+    font-weight: 600;
+    color: #1a1a2e;
+    margin: 0 0 4px 0;
+}
+
+.manageseekers-info p {
+    font-size: 13px;
+    color: #888;
+    margin: 0;
+}
+
+.manageseekers-card-right {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 10px;
+}
+
+.manageseekers-status {
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.manageseekers-status.active {
+    color: #2e7d32;
+}
+
+.manageseekers-status.blocked {
+    color: #c62828;
+}
+
+.manageseekers-actions {
+    display: flex;
+    gap: 8px;
+}
+
+.manageseekers-btn {
+    padding: 8px 16px;
+    border-radius: 6px;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    border: none;
+    transition: opacity 0.2s;
+}
+
+.manageseekers-btn:hover {
+    opacity: 0.85;
+}
+
+.manageseekers-btn.block {
+    background-color: #fff3e0;
+    color: #e65100;
+}
+
+.manageseekers-btn.unblock {
+    background-color: #e8f5e9;
+    color: #2e7d32;
+}
+
+.manageseekers-btn.remove {
+    background-color: #ffebee;
+    color: #c62828;
+}
+
+@media (max-width: 600px) {
+    .manageseekers-card {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .manageseekers-card-right {
+        align-items: flex-start;
+        width: 100%;
+    }
+
+    .manageseekers-actions {
+        width: 100%;
+    }
+
+    .manageseekers-btn {
+        flex: 1;
+        text-align: center;
+    }
+}

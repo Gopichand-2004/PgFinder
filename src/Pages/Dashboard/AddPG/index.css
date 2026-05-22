@@ -1,0 +1,177 @@
+.addpg {
+    max-width: 700px;
+    margin: 0 auto;
+    padding: 24px;
+}
+
+.addpg-back {
+    background: none;
+    border: none;
+    color: #1565c0;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    margin-bottom: 24px;
+    padding: 0;
+}
+
+.addpg-back:hover {
+    text-decoration: underline;
+}
+
+.addpg-title {
+    font-size: 24px;
+    font-weight: 700;
+    color: #1a1a2e;
+    margin-bottom: 24px;
+}
+
+.addpg-error {
+    background-color: #ffebee;
+    color: #c62828;
+    padding: 10px 14px;
+    border-radius: 8px;
+    font-size: 13px;
+    margin-bottom: 16px;
+}
+
+.addpg-form {
+    background-color: white;
+    border-radius: 16px;
+    padding: 32px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+}
+
+.addpg-field {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin-bottom: 20px;
+}
+
+.addpg-field label {
+    font-size: 14px;
+    font-weight: 500;
+    color: #333;
+}
+
+.addpg-field input,
+.addpg-field select,
+.addpg-field textarea {
+    padding: 12px 14px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    font-size: 14px;
+    outline: none;
+    transition: border-color 0.2s;
+    font-family: inherit;
+}
+
+.addpg-field input:focus,
+.addpg-field select:focus,
+.addpg-field textarea:focus {
+    border-color: #1565c0;
+}
+
+.addpg-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+}
+
+.addpg-url-row {
+    display: flex;
+    gap: 8px;
+    align-items: center;
+    margin-bottom: 8px;
+}
+
+.addpg-url-row input {
+    flex: 1;
+}
+
+.addpg-remove-btn {
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    border: none;
+    background-color: #ffebee;
+    color: #c62828;
+    font-size: 14px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    padding: 0;
+}
+
+.addpg-add-url-btn {
+    background: none;
+    border: 1px dashed #1565c0;
+    color: #1565c0;
+    padding: 8px 16px;
+    border-radius: 8px;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    width: fit-content;
+}
+
+.addpg-amenities {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.addpg-amenity {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    padding: 8px 14px;
+    border-radius: 20px;
+    border: 1px solid #ddd;
+    font-size: 13px;
+    cursor: pointer;
+    transition: all 0.2s;
+    background-color: white;
+}
+
+.addpg-amenity input {
+    display: none;
+}
+
+.addpg-amenity.selected {
+    background-color: #e8f0fe;
+    border-color: #1565c0;
+    color: #1565c0;
+    font-weight: 600;
+}
+
+.addpg-submit {
+    width: 100%;
+    padding: 14px;
+    background-color: #1565c0;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    margin-top: 8px;
+    transition: background-color 0.2s;
+}
+
+.addpg-submit:hover {
+    background-color: #0d47a1;
+}
+
+@media (max-width: 600px) {
+    .addpg-row {
+        grid-template-columns: 1fr;
+    }
+
+    .addpg-form {
+        padding: 20px;
+    }
+}

@@ -1,0 +1,161 @@
+.editpg {
+    max-width: 700px;
+    margin: 0 auto;
+    padding: 24px;
+}
+
+.editpg-back {
+    background: none;
+    border: none;
+    color: #1565c0;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    margin-bottom: 24px;
+    padding: 0;
+}
+
+.editpg-back:hover {
+    text-decoration: underline;
+}
+
+.editpg-title {
+    font-size: 24px;
+    font-weight: 700;
+    color: #1a1a2e;
+    margin-bottom: 24px;
+}
+
+.editpg-error {
+    background-color: #ffebee;
+    color: #c62828;
+    padding: 10px 14px;
+    border-radius: 8px;
+    font-size: 13px;
+    margin-bottom: 16px;
+}
+
+.editpg-form {
+    background-color: white;
+    border-radius: 16px;
+    padding: 32px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+}
+
+.editpg-field {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    margin-bottom: 20px;
+}
+
+.editpg-field label {
+    font-size: 14px;
+    font-weight: 500;
+    color: #333;
+}
+
+.editpg-field input,
+.editpg-field select,
+.editpg-field textarea {
+    padding: 12px 14px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    font-size: 14px;
+    outline: none;
+    transition: border-color 0.2s;
+    font-family: inherit;
+}
+
+.editpg-field input:focus,
+.editpg-field select:focus,
+.editpg-field textarea:focus {
+    border-color: #1565c0;
+}
+
+.editpg-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+}
+
+.editpg-amenities {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.editpg-amenity {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    padding: 8px 14px;
+    border-radius: 20px;
+    border: 1px solid #ddd;
+    font-size: 13px;
+    cursor: pointer;
+    transition: all 0.2s;
+    background-color: white;
+}
+
+.editpg-amenity input {
+    display: none;
+    padding: 0;
+    border: none;
+}
+
+.editpg-amenity.selected {
+    background-color: #e8f0fe;
+    border-color: #1565c0;
+    color: #1565c0;
+    font-weight: 600;
+}
+
+.editpg-submit {
+    width: 100%;
+    padding: 14px;
+    background-color: #2e7d32;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.2s;
+    margin-top: 8px;
+}
+
+.editpg-submit:hover {
+    background-color: #1b5e20;
+}
+
+.editpg-notfound {
+    text-align: center;
+    padding: 80px 24px;
+}
+
+.editpg-notfound h2 {
+    font-size: 24px;
+    color: #333;
+    margin-bottom: 16px;
+}
+
+.editpg-notfound button {
+    padding: 12px 24px;
+    background-color: #1565c0;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+@media (max-width: 600px) {
+    .editpg-row {
+        grid-template-columns: 1fr;
+    }
+
+    .editpg-form {
+        padding: 20px;
+    }
+}

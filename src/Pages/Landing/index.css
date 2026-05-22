@@ -1,0 +1,117 @@
+.landing {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #f0f4ff;
+    padding: 24px;
+}
+
+.landing-box {
+    background-color: white;
+    border-radius: 16px;
+    padding: 40px 32px;
+    width: 100%;
+    max-width: 480px;
+    box-shadow: 0 4px 24px rgba(0, 0, 0, 0.08);
+    text-align: center;
+}
+
+.landing-header {
+    margin-bottom: 32px;
+}
+
+.landing-title {
+    font-size: 28px;
+    font-weight: 700;
+    color: #1a1a2e;
+    margin: 0 0 8px 0;
+}
+
+.landing-subtitle {
+    font-size: 15px;
+    color: #888;
+    margin: 0;
+}
+
+.landing-question {
+    font-size: 16px;
+    font-weight: 600;
+    color: #333;
+    margin-bottom: 20px;
+}
+
+.landing-buttons {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    margin-bottom: 32px;
+}
+
+.landing-btn {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 6px;
+    padding: 20px;
+    border-radius: 12px;
+    border: 2px solid transparent;
+    cursor: pointer;
+    transition: transform 0.2s, box-shadow 0.2s;
+    background-color: white;
+}
+
+.landing-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.1);
+}
+
+.landing-btn.seeker {
+    border-color: #1565c0;
+    background-color: #e8f0fe;
+}
+
+.landing-btn.provider {
+    border-color: #2e7d32;
+    background-color: #e8f5e9;
+}
+
+.landing-btn-icon {
+    font-size: 32px;
+}
+
+.landing-btn-title {
+    font-size: 16px;
+    font-weight: 600;
+    color: #1a1a2e;
+}
+
+.landing-btn-sub {
+    font-size: 13px;
+    color: #888;
+}
+
+.landing-login {
+    font-size: 14px;
+    color: #888;
+}
+
+.landing-login-link {
+    color: #1565c0;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.landing-login-link:hover {
+    text-decoration: underline;
+}
+
+@media (max-width: 480px) {
+    .landing-box {
+        padding: 32px 20px;
+    }
+
+    .landing-title {
+        font-size: 24px;
+    }
+}

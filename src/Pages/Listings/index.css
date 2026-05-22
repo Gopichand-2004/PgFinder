@@ -1,0 +1,31 @@
+.listings {
+    padding: 24px;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.listings-title {
+    font-size: 22px;
+    font-weight: 600;
+    margin-bottom: 24px;
+    color: #222;
+}
+
+.listings-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+}
+
+.listings-empty {
+    font-size: 16px;
+    color: #888;
+    margin-top: 40px;
+    text-align: center;
+}
+
+@media (max-width: 768px) {
+    .listings-grid {
+        grid-template-columns: 1fr;
+    }
+}

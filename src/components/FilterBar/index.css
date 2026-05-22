@@ -1,0 +1,21 @@
+.filterbar {
+    display: flex;
+    gap: 16px;
+    margin-bottom: 24px;
+    flex-wrap: wrap;
+}
+
+.filterbar select {
+    padding: 10px 16px;
+    border-radius: 8px;
+    border: 1px solid #ddd;
+    font-size: 14px;
+    color: #333;
+    background-color: white;
+    cursor: pointer;
+    outline: none;
+}
+
+.filterbar select:focus {
+    border-color: #1565c0;
+}

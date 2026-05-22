@@ -1,0 +1,147 @@
+.adminhome {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 24px;
+}
+
+.adminhome-title {
+    font-size: 24px;
+    font-weight: 700;
+    color: #1a1a2e;
+    margin: 0 0 8px 0;
+}
+
+.adminhome-subtitle {
+    font-size: 14px;
+    color: #888;
+    margin-bottom: 32px;
+}
+
+.adminhome-stats {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 16px;
+    margin-bottom: 40px;
+}
+
+.adminhome-stat {
+    border-radius: 12px;
+    padding: 24px 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.adminhome-stat.blue {
+    background-color: #e3f2fd;
+}
+
+.adminhome-stat.green {
+    background-color: #e8f5e9;
+}
+
+.adminhome-stat.purple {
+    background-color: #f3e5f5;
+}
+
+.adminhome-stat.red {
+    background-color: #ffebee;
+}
+
+.adminhome-stat-number {
+    font-size: 36px;
+    font-weight: 700;
+}
+
+.adminhome-stat.blue .adminhome-stat-number {
+    color: #1565c0;
+}
+
+.adminhome-stat.green .adminhome-stat-number {
+    color: #2e7d32;
+}
+
+.adminhome-stat.purple .adminhome-stat-number {
+    color: #6a1b9a;
+}
+
+.adminhome-stat.red .adminhome-stat-number {
+    color: #c62828;
+}
+
+.adminhome-stat-label {
+    font-size: 13px;
+    color: #555;
+    font-weight: 500;
+}
+
+.adminhome-section-title {
+    font-size: 18px;
+    font-weight: 600;
+    color: #1a1a2e;
+    margin-bottom: 16px;
+}
+
+.adminhome-cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.adminhome-card {
+    background-color: white;
+    border-radius: 12px;
+    padding: 24px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+    cursor: pointer;
+    transition: transform 0.2s, box-shadow 0.2s;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.adminhome-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.1);
+}
+
+.adminhome-card-icon {
+    font-size: 32px;
+}
+
+.adminhome-card h4 {
+    font-size: 16px;
+    font-weight: 600;
+    color: #1a1a2e;
+    margin: 0;
+}
+
+.adminhome-card p {
+    font-size: 13px;
+    color: #888;
+    margin: 0;
+    line-height: 1.5;
+}
+
+.adminhome-card-link {
+    font-size: 13px;
+    color: #1565c0;
+    font-weight: 600;
+    margin-top: 8px;
+}
+
+@media (max-width: 768px) {
+    .adminhome-stats {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .adminhome-cards {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 480px) {
+    .adminhome-stats {
+        grid-template-columns: 1fr;
+    }
+}
