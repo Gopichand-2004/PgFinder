@@ -11,7 +11,7 @@ import Home from './Pages/Home'
 import Listings from './Pages/Listings'
 import PGDetail from './Pages/PGDetail'
 
-import DashboardHome from './pages/dashboard/DashboardHome'
+import DashboardHome from './Pages/dashboard/DashboardHome'
 import AddPG from './Pages/dashboard/AddPG'
 import EditPG from './Pages/dashboard/EditPG'
 import Vacancies from './Pages/dashboard/Vacancies'
